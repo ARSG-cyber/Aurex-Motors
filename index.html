@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AUREX MOTORS — Premium and certified pre-owned cars, luxury SUVs, performance vehicles, and sports cars. Driven by Distinction." />
+    <meta name="theme-color" content="#0d0d0f" />
+    
+    <title>AUREX MOTORS — Driven by Distinction</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+
+  </head>
+  <body>
+    <!-- Skip link -->
+    <a href="#main" class="skip-link" data-i18n="skipLink">Skip to content</a>
+
+    <!-- ============ NAVIGATION ============ -->
+    <header class="nav" id="nav" role="banner">
+
+      <div class="nav__inner container">
+
+        <a href="#home" class="nav__brand" aria-label="AUREX MOTORS — home">
+          <span class="nav__brand-mark">AUREX</span>
+          <span class="nav__brand-sub" data-i18n="brandSub">MOTORS</span>
+        </a>
+
+        <nav class="nav__links"  id="navLinks"   aria-label="Primary">
+          <a href="#home"      class="nav__link" data-i18n="nav.home">Home</a>
+          <a href="#inventory" class="nav__link" data-i18n="nav.inventory">Inventory</a>
+          <a href="#about"     class="nav__link" data-i18n="nav.about">About</a>
+          <a href="#services"  class="nav__link" data-i18n="nav.services">Services</a>
+          <a href="#contact"   class="nav__link" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="nav__actions">
+          <div class="lang-select">
+            <button
+              class="lang-select__btn"
+              id="langBtn"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-label="Select language"
+            >
+              <svg class="lang-select__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" />
+                <path d="M3 12h18M12 3c2.5 2.5 3.8 5.8 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.8-3.8-9s1.3-6.5 3.8-9z" fill="none" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+              <span id="langCurrent">EN</span>
+              <svg class="lang-select__chevron" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="lang-select__menu" id="langMenu" role="listbox" aria-label="Language">
+              <li role="option" aria-selected="true" data-lang="en" class="lang-select__item is-active">
+                <span class="lang-select__code">EN</span><span data-i18n="lang.en">English</span>
+              </li>
+              <li role="option" aria-selected="false" data-lang="ur" class="lang-select__item">
+                <span class="lang-select__code">UR</span><span data-i18n="lang.ur">اردو</span>
+              </li>
+              <li role="option" aria-selected="false" data-lang="es" class="lang-select__item">
+                <span class="lang-select__code">ES</span><span data-i18n="lang.es">Español</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="#inventory" class="btn btn--gold nav__cta" data-i18n="nav.cta">Explore Collection</a>
+
+          <button
+            class="nav__toggle"
+            id="navToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu__head">
+          <span class="mobile-menu__brand">AUREX <em>MOTORS</em></span>
+          <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <nav class="mobile-menu__nav" aria-label="Mobile primary">
+          <a href="#home" class="mobile-menu__link" data-i18n="nav.home">Home</a>
+          <a href="#inventory" class="mobile-menu__link" data-i18n="nav.inventory">Inventory</a>
+          <a href="#about" class="mobile-menu__link" data-i18n="nav.about">About</a>
+          <a href="#services" class="mobile-menu__link" data-i18n="nav.services">Services</a>
+          <a href="#contact" class="mobile-menu__link" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="#inventory" class="btn btn--gold mobile-menu__cta" data-i18n="nav.cta">Explore Collection</a>
+        <div class="mobile-menu__lang" role="group" aria-label="Language">
+          <button class="mobile-menu__lang-btn" data-lang="en">EN · English</button>
+          <button class="mobile-menu__lang-btn" data-lang="ur">UR · اردو</button>
+          <button class="mobile-menu__lang-btn" data-lang="es">ES · Español</button>
+        </div>
+      </div>
+      <div class="mobile-menu__overlay" id="mobileMenuOverlay" aria-hidden="true"></div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home" aria-labelledby="heroTitle">
+        <div class="hero__media">
+          <img
+            class="hero__img"
+            src="https://images.pexels.com/photos/30968112/pexels-photo-30968112.jpeg?auto=compress&cs=tinysrgb&w=1920"
+            alt="A Porsche 911 on the streets of Tokyo at night, lit by colorful neon signs."
+            fetchpriority="high"
+          />
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__content container">
+          <span class="eyebrow hero__eyebrow" data-i18n="hero.eyebrow" data-reveal>The AUREX Collection</span>
+          <h1 class="hero__title" id="heroTitle" data-i18n="hero.title" data-reveal>Find Your Kind of Extraordinary.</h1>
+          <p class="hero__copy" data-i18n="hero.copy" data-reveal>Discover exceptional vehicles, carefully selected for those who expect more from every drive.</p>
+          <div class="hero__actions" data-reveal>
+            <a href="#inventory" class="btn btn--gold btn--lg" data-i18n="hero.primaryCta">Explore Inventory</a>
+            <a href="#about" class="btn btn--ghost btn--lg" data-i18n="hero.secondaryCta">Discover Our Story</a>
+          </div>
+        </div>
+
+        <a href="#search" class="scroll-indicator" aria-label="Scroll down" data-i18n-aria="scroll.aria">
+          <span class="scroll-indicator__label" data-i18n="hero.scroll">Scroll</span>
+          <span class="scroll-indicator__line" aria-hidden="true"></span>
+        </a>
+
+        <span class="hero__editorial-label" data-i18n="hero.editorialLabel">Curated Automotive Excellence</span>
+      </section>
+
+      <!-- ============ SEARCH PANEL ============ -->
+      <section class="search" id="search" aria-labelledby="searchTitle">
+        <div class="container">
+          <h2 class="sr-only" id="searchTitle" data-i18n="search.title">Find your vehicle</h2>
+          <form class="search__panel" id="searchForm" aria-describedby="searchTitle" autocomplete="off">
+            <div class="search__field">
+              <label for="searchMake" class="search__label" data-i18n="search.make">Make</label>
+              <div class="search__control">
+                <select id="searchMake" class="search__select" data-i18n-aria="search.makeAria">
+                  <option value="" data-i18n="search.anyMake">Any make</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="search__field">
+              <label for="searchType" class="search__label" data-i18n="search.type">Type</label>
+              <div class="search__control">
+                <select id="searchType" class="search__select" data-i18n-aria="search.typeAria">
+                  <option value="" data-i18n="search.anyType">Any type</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="search__field">
+              <label for="searchMinPrice" class="search__label" data-i18n="search.minPrice">Min price</label>
+              <div class="search__control">
+                <select id="searchMinPrice" class="search__select" data-i18n-aria="search.minPriceAria">
+                  <option value="0" data-i18n="search.noMin">No minimum</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="search__field">
+              <label for="searchMaxPrice" class="search__label" data-i18n="search.maxPrice">Max price</label>
+              <div class="search__control">
+                <select id="searchMaxPrice" class="search__select" data-i18n-aria="search.maxPriceAria">
+                  <option value="999999" data-i18n="search.noMax">No maximum</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="search__actions">
+              <button type="submit" class="btn btn--gold search__submit" data-i18n="search.find">Find My Car</button>
+              <button type="button" class="btn btn--ghost search__reset" id="searchReset" data-i18n="search.reset">Reset</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ============ FEATURED INVENTORY ============ -->
+      <section class="inventory" id="inventory" aria-labelledby="inventoryTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow" data-i18n="inventory.eyebrow">Featured Collection</span>
+            <h2 class="section-head__title" id="inventoryTitle" data-i18n="inventory.title">Exceptional Cars. Exceptional Standards.</h2>
+            <p class="section-head__copy" data-i18n="inventory.copy">Explore a carefully curated selection of vehicles chosen for their design, performance, comfort, and condition.</p>
+          </div>
+
+          <div class="filters" role="group" aria-label="Category filters" data-reveal>
+            <button class="filter-pill is-active" data-filter="all" data-i18n="inventory.filter.all">All</button>
+            <button class="filter-pill" data-filter="sports" data-i18n="inventory.filter.sports">Sports</button>
+            <button class="filter-pill" data-filter="luxury" data-i18n="inventory.filter.luxury">Luxury</button>
+            <button class="filter-pill" data-filter="suv" data-i18n="inventory.filter.suv">SUVs</button>
+          </div>
+
+          <div class="inventory__grid" id="inventoryGrid" aria-live="polite" aria-busy="false"></div>
+
+          <div class="inventory__empty" id="inventoryEmpty" hidden>
+            <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="inventory__empty-icon">
+              <circle cx="26" cy="30" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M36 40l14 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <h3 class="inventory__empty-title" data-i18n="inventory.emptyTitle">No vehicles match your search</h3>
+            <p class="inventory__empty-copy" data-i18n="inventory.emptyCopy">Try adjusting your filters or resetting the search to see the full collection.</p>
+            <button class="btn btn--ghost" id="emptyReset" data-i18n="search.reset">Reset</button>
+          </div>
+
+          <div class="inventory__all-cta" data-reveal>
+            <button class="btn btn--outline btn--lg" id="viewAllBtn" data-i18n="inventory.viewAll">View All Vehicles</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BRAND STORY ============ -->
+      <section class="story" id="about" aria-labelledby="storyTitle">
+        <div class="container story__grid">
+          <div class="story__media" data-reveal>
+            <img
+              class="story__img story__img--main"
+              src="https://images.pexels.com/photos/27692895/pexels-photo-27692895.jpeg?auto=compress&cs=tinysrgb&w=1100"
+              alt="Elegant luxury car interior with a finely crafted steering wheel and dashboard."
+              loading="lazy"
+            />
+            <img
+              class="story__img story__img--inset"
+              src="https://images.pexels.com/photos/326259/pexels-photo-326259.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Red leather sports car interior with a mountain backdrop through the window."
+              loading="lazy"
+            />
+          </div>
+          <div class="story__content" data-reveal>
+            <span class="eyebrow" data-i18n="story.eyebrow">Our Story</span>
+            <h2 class="story__title" id="storyTitle" data-i18n="story.title">More Than a Car. A Better Way to Drive.</h2>
+            <p class="story__copy" data-i18n="story.copy">At AUREX Motors, we believe choosing a car should feel as rewarding as driving it. Our curated collection brings together exceptional design, thoughtful selection, and a more personal approach to finding your next vehicle.</p>
+
+            <ul class="principles">
+              <li class="principle">
+                <span class="principle__num">01</span>
+                <div>
+                  <h3 class="principle__title" data-i18n="story.p1.title">Carefully Selected</h3>
+                  <p class="principle__copy" data-i18n="story.p1.copy">Every vehicle is chosen with intention, not chance.</p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__num">02</span>
+                <div>
+                  <h3 class="principle__title" data-i18n="story.p2.title">Quality Focused</h3>
+                  <p class="principle__copy" data-i18n="story.p2.copy">Condition and craftsmanship matter as much as the badge.</p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__num">03</span>
+                <div>
+                  <h3 class="principle__title" data-i18n="story.p3.title">Customer First</h3>
+                  <p class="principle__copy" data-i18n="story.p3.copy">A personal, unhurried experience from first visit to first drive.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ WHY CHOOSE AUREX ============ -->
+      <section class="why" id="services" aria-labelledby="whyTitle">
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <span class="eyebrow" data-i18n="why.eyebrow">Why AUREX</span>
+            <h2 class="section-head__title" id="whyTitle" data-i18n="why.title">A Smarter Way to Find Your Next Car</h2>
+          </div>
+
+          <div class="why__grid">
+            <article class="why__card" data-reveal>
+              <span class="why__icon">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4l2.8 6.4 6.9.7-5.2 4.6 1.5 6.8L16 19.8 9.9 22.5l1.5-6.8-5.2-4.6 6.9-.7L16 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="why__title" data-i18n="why.b1.title">Carefully Curated Inventory</h3>
+              <p class="why__copy" data-i18n="why.b1.copy">We hand-pick each vehicle for design, performance, and condition — so you only browse worth-your-time options.</p>
+            </article>
+
+            <article class="why__card" data-reveal>
+              <span class="why__icon">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 3l12 4v8c0 7-5 12-12 14C4 27 3 22 3 15V7l13-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M11 15l4 4 7-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="why__title" data-i18n="why.b2.title">Transparent Vehicle Information</h3>
+              <p class="why__copy" data-i18n="why.b2.copy">Clear specifications, honest condition notes, and straightforward pricing on every listing.</p>
+            </article>
+
+            <article class="why__card" data-reveal>
+              <span class="why__icon">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M6 24V14a10 10 0 0120 0v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 24h26M10 24v3M22 24v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <h3 class="why__title" data-i18n="why.b3.title">Personalized Assistance</h3>
+              <p class="why__copy" data-i18n="why.b3.copy">Real guidance from people who listen — matching vehicles to your taste, needs, and budget.</p>
+            </article>
+
+            <article class="why__card" data-reveal>
+              <span class="why__icon">
+                <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 20c0-6 5-10 11-10s11 4 11 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="9" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 22v4M23 22v4M5 22h22v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <h3 class="why__title" data-i18n="why.b4.title">A Premium Buying Experience</h3>
+              <p class="why__copy" data-i18n="why.b4.copy">From first viewing to final paperwork, an unhurried, refined process built around you.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROMO / CUSTOMER EXPERIENCE ============ -->
+      <section class="promo" aria-labelledby="promoTitle">
+        <div class="promo__media">
+          <img
+            class="promo__img"
+            src="https://images.pexels.com/photos/5054166/pexels-photo-5054166.jpeg?auto=compress&cs=tinysrgb&w=1920"
+            alt="A modern luxury car driving on an open road at sunset."
+            loading="lazy"
+          />
+          <div class="promo__overlay"></div>
+        </div>
+        <div class="promo__content container" data-reveal>
+          <span class="eyebrow eyebrow--light" data-i18n="promo.eyebrow">Premium Experience</span>
+          <h2 class="promo__title" id="promoTitle" data-i18n="promo.title">Your Next Chapter Starts Here.</h2>
+          <p class="promo__copy" data-i18n="promo.copy">Find the vehicle that fits your ambition, your lifestyle, and the way you want to move through the world.</p>
+          <div class="promo__actions">
+            <a href="#inventory" class="btn btn--gold btn--lg" data-i18n="promo.cta1">Explore the Collection</a>
+            <a href="#contact" class="btn btn--ghost-light btn--lg" data-i18n="promo.cta2">Contact Our Team</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="testimonials" id="testimonials" aria-labelledby="testiTitle">
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <span class="eyebrow" data-i18n="testi.eyebrow">Client Voices</span>
+            <h2 class="section-head__title" id="testiTitle" data-i18n="testi.title">What Our Clients Say</h2>
+            <p class="section-head__note" data-i18n="testi.note">Illustrative demo content — not real verified reviews.</p>
+          </div>
+
+          <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Testimonials" data-reveal>
+            <div class="carousel__viewport" id="carouselViewport">
+              <ul class="carousel__track" id="carouselTrack"></ul>
+            </div>
+
+            <div class="carousel__controls">
+              <button class="carousel__btn" id="carouselPrev" aria-label="Previous testimonial" data-i18n-aria="testi.prevAria">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="Choose testimonial"></div>
+              <button class="carousel__btn" id="carouselNext" aria-label="Next testimonial" data-i18n-aria="testi.nextAria">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="contact" id="contact" aria-labelledby="contactTitle">
+        <div class="container contact__grid">
+          <div class="contact__intro" data-reveal>
+            <span class="eyebrow" data-i18n="contact.eyebrow">Get in Touch</span>
+            <h2 class="contact__title" id="contactTitle" data-i18n="contact.title">Let's Find Your Next Car.</h2>
+            <p class="contact__copy" data-i18n="contact.copy">Tell us what you're looking for and our team will help you find the right vehicle from our collection.</p>
+
+            <ul class="contact__list">
+              <li class="contact__item">
+                <span class="contact__item-label" data-i18n="contact.email">Email</span>
+                <span class="contact__item-value">hello@aurexmotors.example</span>
+              </li>
+              <li class="contact__item">
+                <span class="contact__item-label" data-i18n="contact.phone">Phone</span>
+                <span class="contact__item-value">+1 (555) 018-2200</span>
+              </li>
+              <li class="contact__item">
+                <span class="contact__item-label" data-i18n="contact.showroom">Showroom</span>
+                <span class="contact__item-value" data-i18n="contact.showroomValue">1200 Grand Boulevard, Metro City</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate data-reveal>
+            <div class="field">
+              <label for="cf-name" class="field__label" data-i18n="contact.form.name">Full name</label>
+              <input type="text" id="cf-name" name="name" class="field__input" required autocomplete="name" data-i18n-aria="contact.form.nameAria" />
+              <p class="field__error" id="err-name" hidden data-i18n="contact.form.nameErr"></p>
+            </div>
+
+            <div class="field">
+              <label for="cf-email" class="field__label" data-i18n="contact.form.email">Email address</label>
+              <input type="email" id="cf-email" name="email" class="field__input" required autocomplete="email" data-i18n-aria="contact.form.emailAria" />
+              <p class="field__error" id="err-email" hidden data-i18n="contact.form.emailErr"></p>
+            </div>
+
+            <div class="field">
+              <label for="cf-phone" class="field__label" data-i18n="contact.form.phone">Phone number <span class="field__optional" data-i18n="contact.form.optional">(optional)</span></label>
+              <input type="tel" id="cf-phone" name="phone" class="field__input" autocomplete="tel" data-i18n-aria="contact.form.phoneAria" />
+            </div>
+
+            <div class="field">
+              <label for="cf-vehicle" class="field__label" data-i18n="contact.form.vehicle">Vehicle of interest</label>
+              <input type="text" id="cf-vehicle" name="vehicle" class="field__input" list="vehicleList" data-i18n-aria="contact.form.vehicleAria" />
+              <datalist id="vehicleList"></datalist>
+            </div>
+
+            <div class="field">
+              <label for="cf-message" class="field__label" data-i18n="contact.form.message">Message</label>
+              <textarea id="cf-message" name="message" class="field__input field__input--area" required rows="4" data-i18n-aria="contact.form.messageAria"></textarea>
+              <p class="field__error" id="err-message" hidden data-i18n="contact.form.messageErr"></p>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--lg btn--block" id="cfSubmit" data-i18n="contact.form.submit">Submit Inquiry</button>
+
+            <div class="contact__confirm" id="contactConfirm" role="status" aria-live="polite" hidden>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <p class="contact__confirm-text" data-i18n="contact.form.confirm">Thank you — this is a frontend demonstration, so no message was actually sent. Your inquiry was not stored.</p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">AUREX <em>MOTORS</em></span>
+          <p class="footer__statement" data-i18n="footer.statement">Driven by Distinction. A curated collection of premium and performance vehicles for those who expect more.</p>
+          <div class="footer__social" aria-label="Social media">
+            <a href="#" class="footer__social-link" aria-label="Instagram (demo link)" data-i18n-aria="footer.socialIg">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="X / Twitter (demo link)" data-i18n-aria="footer.socialX">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube (demo link)" data-i18n-aria="footer.socialYt">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.2l5 2.8-5 2.8z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn (demo link)" data-i18n-aria="footer.socialLi">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 10v6M7 7.6v.01M11 16v-3.2c0-1.2.8-2 2-2s2 .8 2 2V16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer navigation">
+          <h3 class="footer__col-title" data-i18n="footer.navTitle">Navigation</h3>
+          <a href="#home" class="footer__link" data-i18n="nav.home">Home</a>
+          <a href="#inventory" class="footer__link" data-i18n="nav.inventory">Inventory</a>
+          <a href="#about" class="footer__link" data-i18n="nav.about">About</a>
+          <a href="#services" class="footer__link" data-i18n="nav.services">Services</a>
+          <a href="#contact" class="footer__link" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <nav class="footer__col" aria-label="Footer inventory">
+          <h3 class="footer__col-title" data-i18n="footer.invTitle">Inventory</h3>
+          <a href="#inventory" class="footer__link" data-i18n="inventory.filter.sports">Sports</a>
+          <a href="#inventory" class="footer__link" data-i18n="inventory.filter.luxury">Luxury</a>
+          <a href="#inventory" class="footer__link" data-i18n="inventory.filter.suv">SUVs</a>
+          <a href="#inventory" class="footer__link" data-i18n="footer.invAll">View all vehicles</a>
+        </nav>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title" data-i18n="footer.contactTitle">Contact</h3>
+          <span class="footer__link footer__link--static">hello@aurexmotors.example</span>
+          <span class="footer__link footer__link--static">+1 (555) 018-2200</span>
+          <span class="footer__link footer__link--static" data-i18n="contact.showroomValue">1200 Grand Boulevard, Metro City</span>
+
+          <div class="footer__lang" role="group" aria-label="Language">
+            <button class="footer__lang-btn" data-lang="en">EN</button>
+            <button class="footer__lang-btn" data-lang="ur">UR</button>
+            <button class="footer__lang-btn" data-lang="es">ES</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom container">
+        <p class="footer__copy">&copy; <span id="copyYear"></span> AUREX MOTORS. <span data-i18n="footer.rights">All rights reserved.</span> <span class="footer__demo" data-i18n="footer.demo">Fictional demo brand.</span></p>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-top" id="backTop" aria-label="Back to top" data-i18n-aria="backTop.aria">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <!-- ============ VEHICLE MODAL ============ -->
+    <div class="modal" id="vehicleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal__backdrop" id="modalBackdrop"></div>
+      <div class="modal__panel" role="document">
+        <button class="modal__close" id="modalClose" aria-label="Close dialog" data-i18n-aria="modal.closeAria">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <div class="modal__media">
+          <img id="modalImg" src="" alt="" />
+          <span class="modal__badge" id="modalBadge" hidden></span>
+        </div>
+        <div class="modal__body">
+          <span class="modal__make" id="modalMake"></span>
+          <h2 class="modal__title" id="modalTitle"></h2>
+          <p class="modal__price" id="modalPrice"></p>
+          <p class="modal__desc" id="modalDesc"></p>
+          <h3 class="modal__spec-heading" data-i18n="modal.specs">Specifications</h3>
+          <ul class="modal__specs" id="modalSpecs"></ul>
+          <div class="modal__actions">
+            <button class="btn btn--gold" id="modalInquire" data-i18n="modal.inquire">Inquire About This Vehicle</button>
+            <button class="btn btn--ghost" id="modalFav" data-i18n="modal.favorite">Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
